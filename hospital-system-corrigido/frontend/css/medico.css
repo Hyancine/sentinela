@@ -1,0 +1,341 @@
+/* =================================
+   HOSPITAL SANTA MARIA
+   PAINEL MÉDICO
+   TEMA ROSA PROFISSIONAL
+================================= */
+
+:root {
+    --rosa: #d63384;
+    --rosa-escuro: #ad2166;
+    --rosa-medio: #e7549b;
+    --rosa-claro: #fff0f6;
+    --rosa-fundo: #fff5f9;
+    --rosa-borda: #f2d5e3;
+    --texto: #54263e;
+    --texto-secundario: #79546a;
+    --branco: #ffffff;
+}
+
+/* RESET GERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* FUNDO */
+
+body {
+    min-height: 100vh;
+    padding: 30px 18px;
+    background: linear-gradient(135deg, #ffe5f0, #fff5f9);
+    color: var(--texto);
+}
+
+/* CONTAINER PRINCIPAL */
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid var(--rosa-borda);
+    border-radius: 22px;
+    box-shadow: 0 15px 45px rgba(190, 60, 120, 0.12);
+}
+
+/* TÍTULOS */
+
+h2 {
+    color: var(--rosa-escuro);
+    font-size: 30px;
+    margin-bottom: 28px;
+    padding-bottom: 18px;
+    border-bottom: 2px solid #f8dce9;
+}
+
+h3 {
+    color: var(--rosa);
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+/* LISTA DE PACIENTES */
+
+#triagens {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+/* CARTÕES */
+
+.card {
+    background: #fff8fb;
+    border: 1px solid var(--rosa-borda);
+    border-left: 5px solid var(--rosa);
+    border-radius: 15px;
+    padding: 22px;
+    box-shadow: 0 4px 14px rgba(190, 60, 120, 0.07);
+    transition: 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 9px 22px rgba(190, 60, 120, 0.14);
+}
+
+.card h3 {
+    color: var(--rosa-escuro);
+    font-size: 19px;
+    margin-bottom: 14px;
+}
+
+.card p {
+    color: var(--texto-secundario);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 9px;
+}
+
+.card b {
+    color: var(--rosa-escuro);
+}
+
+/* CLASSIFICAÇÃO DE RISCO */
+
+.baixo,
+.verde {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #dcf8e6;
+    color: #116b36;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.medio,
+.amarelo {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #fff1cc;
+    color: #8b5a00;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.alto,
+.vermelho {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #ffe5e8;
+    color: #b42332;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* CAMPOS */
+
+input,
+select,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 14px 15px;
+    margin-bottom: 16px;
+    border: 1px solid #edcbdc;
+    border-radius: 10px;
+    background: #fff8fb;
+    color: var(--texto);
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--rosa);
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(214, 51, 132, 0.12);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #c5a5b6;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+/* PACIENTE SELECIONADO */
+
+#paciente {
+    background: #fff0f6;
+    border-color: #edc1d8;
+    color: var(--rosa-escuro);
+    font-weight: bold;
+}
+
+/* BOTÕES */
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 13px 20px;
+    background: linear-gradient(135deg, #e7549b, #c52b76);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(214, 51, 132, 0.22);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.card button {
+    width: 100%;
+    margin-top: 12px;
+}
+
+/* DIVISÓRIA */
+
+hr {
+    border: none;
+    border-top: 1px solid var(--rosa-borda);
+    margin: 30px 0;
+}
+
+/* ÁREA DA CONSULTA */
+
+.container > h3 {
+    margin-bottom: 20px;
+    font-size: 23px;
+    color: var(--rosa-escuro);
+}
+
+/* CONSULTÓRIO */
+
+.consultorio-input {
+    width: 100%;
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    background: #ffffff;
+    border: 1px solid var(--rosa-borda);
+    border-left: 5px solid var(--rosa);
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(190, 60, 120, 0.08);
+}
+
+.consultorio-input label {
+    color: var(--rosa-escuro);
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.consultorio-input input {
+    width: 85px;
+    margin: 0;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    background: #fff0f6;
+}
+
+.consultorio-input span {
+    color: var(--texto-secundario);
+    font-size: 13px;
+}
+
+/* SELEÇÃO DE TEXTO */
+
+::selection {
+    background: var(--rosa);
+    color: #ffffff;
+}
+
+/* BARRA DE ROLAGEM */
+
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: #fff0f6;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #e6a4c4;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--rosa);
+}
+
+/* FOCO ACESSÍVEL */
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid rgba(214, 51, 132, 0.25);
+    outline-offset: 2px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        padding: 22px 16px;
+        margin: 10px auto;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    #triagens {
+        grid-template-columns: 1fr;
+    }
+
+    .consultorio-input {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .consultorio-input input {
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+    }
+}

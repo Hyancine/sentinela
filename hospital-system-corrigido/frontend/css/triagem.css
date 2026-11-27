@@ -1,0 +1,222 @@
+/* =========================================
+   HOSPITAL INOVA SAÚDE
+   CADASTRO DE PACIENTES - TRIAGEM
+   TEMA ROSA PROFISSIONAL
+========================================= */
+
+:root {
+    --rosa: #d63384;
+    --rosa-escuro: #ad2166;
+    --rosa-medio: #e7549b;
+    --rosa-claro: #fff0f6;
+    --rosa-borda: #f2d5e3;
+    --texto: #54263e;
+    --texto-secundario: #956b80;
+    --branco: #ffffff;
+}
+
+/* CONFIGURAÇÃO GERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #ffe0ed, #fff5f9, #fce8f1);
+    color: var(--texto);
+    min-height: 100vh;
+    padding: 35px 15px;
+}
+
+/* CONTAINER PRINCIPAL */
+
+.container {
+    width: 100%;
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 40px;
+    background: var(--branco);
+    border-radius: 20px;
+    border: 1px solid var(--rosa-borda);
+    box-shadow: 0 10px 35px rgba(190, 60, 120, 0.13);
+}
+
+/* TÍTULO */
+
+h2 {
+    text-align: center;
+    color: var(--rosa);
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #f8dce9;
+}
+
+/* CAMPOS */
+
+input,
+select,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 15px 16px;
+    margin-bottom: 17px;
+    border: 1px solid #edcbdc;
+    border-radius: 11px;
+    background: #fff8fb;
+    color: var(--texto);
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* PLACEHOLDER */
+
+input::placeholder,
+textarea::placeholder {
+    color: #b58a9f;
+}
+
+/* EFEITO AO CLICAR */
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--rosa);
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(214, 51, 132, 0.12);
+}
+
+/* SELECT */
+
+select {
+    cursor: pointer;
+}
+
+select option {
+    background: #ffffff;
+    color: var(--texto);
+}
+
+/* ÁREA DE SINTOMAS */
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+    line-height: 1.5;
+}
+
+/* CAMPO DE FOTO */
+
+input[type="file"] {
+    padding: 13px;
+    background: #fff0f6;
+    border: 2px dashed #e8a9c8;
+    cursor: pointer;
+    color: var(--texto);
+}
+
+input[type="file"]::file-selector-button {
+    background: var(--rosa);
+    color: #ffffff;
+    border: none;
+    padding: 9px 14px;
+    margin-right: 12px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+input[type="file"]::file-selector-button:hover {
+    background: var(--rosa-escuro);
+}
+
+/* BOTÃO CADASTRAR */
+
+button {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #e7549b, #c52b76);
+    color: #ffffff;
+    border: none;
+    border-radius: 11px;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #c52b76, #ad2166);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(214, 51, 132, 0.25);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* CAMPOS DE DATA */
+
+input[type="date"] {
+    cursor: pointer;
+}
+
+/* SELEÇÃO DE TEXTO */
+
+::selection {
+    background: var(--rosa);
+    color: #ffffff;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .container {
+        padding: 25px 18px;
+        margin: 10px auto;
+        border-radius: 15px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    input,
+    select,
+    textarea {
+        padding: 13px;
+        font-size: 14px;
+    }
+
+    button {
+        font-size: 15px;
+        padding: 14px;
+    }
+}
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 400px) {
+
+    .container {
+        padding: 20px 13px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+}

@@ -1,0 +1,210 @@
+/* =====================================
+   HOSPITAL INOVA SAÚDE
+   TELA DE LOGIN
+   TEMA ROSA PROFISSIONAL
+===================================== */
+
+:root {
+    --rosa: #d63384;
+    --rosa-escuro: #ad2166;
+    --rosa-medio: #e7549b;
+    --rosa-claro: #fff0f6;
+    --rosa-borda: #f2d5e3;
+    --texto: #54263e;
+    --texto-secundario: #79546a;
+    --branco: #ffffff;
+}
+
+/* RESET GERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FUNDO */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #ffe0ed, #fff5f9, #fce8f1);
+    color: var(--texto);
+}
+
+/* CARD PRINCIPAL */
+
+.card {
+    width: 100%;
+    max-width: 430px;
+    padding: 40px 35px;
+    background: #ffffff;
+    border-radius: 22px;
+    text-align: center;
+    border: 1px solid var(--rosa-borda);
+    box-shadow: 0 15px 45px rgba(190, 60, 120, 0.15);
+    animation: aparecer 0.7s ease;
+}
+
+/* ANIMAÇÃO */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* LOGO */
+
+.logo {
+    width: 125px;
+    height: 125px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+/* TÍTULO */
+
+h1 {
+    color: var(--rosa);
+    font-size: 30px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.card > p {
+    color: var(--texto-secundario);
+    font-size: 14px;
+    margin-bottom: 32px;
+}
+
+/* FORMULÁRIO */
+
+form {
+    width: 100%;
+}
+
+/* CAMPOS */
+
+.input-group {
+    position: relative;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.input-group input {
+    width: 100%;
+    height: 55px;
+    padding: 15px;
+    border: 1px solid #edcbdc;
+    border-radius: 11px;
+    outline: none;
+    background: #fff8fb;
+    color: var(--texto);
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+/* EFEITO DE FOCO */
+
+.input-group input:focus {
+    border-color: var(--rosa);
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(214, 51, 132, 0.12);
+}
+
+/* LABEL FLUTUANTE */
+
+.input-group label {
+    position: absolute;
+    left: 15px;
+    top: 17px;
+    color: #b58a9f;
+    font-size: 14px;
+    pointer-events: none;
+    transition: 0.3s;
+    background: transparent;
+}
+
+/* LABEL SOBE AO DIGITAR */
+
+.input-group input:focus ~ label,
+.input-group input:valid ~ label {
+    top: -9px;
+    left: 12px;
+    padding: 0 5px;
+    font-size: 12px;
+    color: var(--rosa-escuro);
+    background: #ffffff;
+}
+
+/* BOTÃO ENTRAR */
+
+button {
+    width: 100%;
+    height: 53px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #e7549b, #c52b76);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #c52b76, #ad2166);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(214, 51, 132, 0.25);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* RODAPÉ */
+
+.footer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #f2dce7;
+    color: #b08da0;
+    font-size: 12px;
+}
+
+/* SELEÇÃO DE TEXTO */
+
+::selection {
+    background: var(--rosa);
+    color: #ffffff;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 480px) {
+    .card {
+        padding: 30px 22px;
+    }
+
+    .logo {
+        width: 105px;
+        height: 105px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}
